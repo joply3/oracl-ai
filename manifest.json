@@ -1,0 +1,24 @@
+{
+  "name": "ORACL Trencher",
+  "short_name": "ORACL",
+  "description": "Cryptocurrency Trading Dashboard",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#05070b",
+  "theme_color": "#4fd6ff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
